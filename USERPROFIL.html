@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QuizZone - Profile</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">QuizZone</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="quizzes.html">Quizzes</a></li>
+          <li class="nav-item"><a class="nav-link" href="profile.html">Profile</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container py-5">
+    <div class="row">
+      <div class="col-md-4 text-center">
+        <img src="data:image/jpeg;base64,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" class="rounded-circle img-fluid" alt="User Avatar" style="max-width: 200px;">
+        <h3 class="mt-3">YASH SEJPAL</h3>
+        <p>Member since: Jan 2025</p>
+      </div>
+      <div class="col-md-8">
+        <h4>Your Statistics</h4>
+        <ul class="list-group">
+          <li class="list-group-item d-flex justify-content-between align-items-center">
+            Quizzes taken
+            <span class="badge bg-primary rounded-pill">12</span>
+          </li>
+          <li class="list-group-item d-flex justify-content-between align-items-center">
+            Best score
+            <span class="badge bg-primary rounded-pill">98%</span>
+          </li>
+          <li class="list-group-item d-flex justify-content-between align-items-center">
+            Average score
+            <span class="badge bg-primary rounded-pill">85%</span>
+          </li>
+        </ul>
+        <div class="mt-4">
+          <a href="QUIZ1.HTML" class="btn btn-outline-primary">Take More Quizzes</a>
+          <a href="edit-profile.html" class="btn btn-primary">Edit Profile</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
